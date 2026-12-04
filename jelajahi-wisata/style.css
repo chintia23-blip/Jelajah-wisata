@@ -1,0 +1,171 @@
+/* =========================
+   DESAIN DASAR WEBSITE
+   ========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5ef;
+    color: #333333;
+    line-height: 1.7;
+}
+
+/* =========================
+   HEADER
+   ========================= */
+
+header {
+    background-color: #244c3a;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin: 10px 0 0;
+    color: #e0eadf;
+}
+
+/* =========================
+   NAVIGASI STICKY
+   ========================= */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background-color: #ffffff;
+    padding: 15px;
+    text-align: center;
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+nav a {
+    display: inline-block;
+    color: #244c3a;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 20px;
+    padding: 5px 10px;
+}
+
+nav a:hover,
+nav a.aktif {
+    color: #ffffff;
+    background-color: #527d61;
+    border-radius: 5px;
+}
+
+/* =========================
+   KONTEN UTAMA
+   ========================= */
+
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+h2 {
+    color: #244c3a;
+    margin-top: 0;
+}
+
+.intro {
+    background-color: #e6eee4;
+}
+
+/* =========================
+   GAMBAR MENGGUNAKAN FLOAT
+   ========================= */
+
+.gambar-wisata {
+    float: left;
+    width: 280px;
+    height: 190px;
+    object-fit: cover;
+
+    margin: 0 20px 15px 0;
+    border-radius: 8px;
+}
+
+/* Membersihkan float agar bagian berikutnya
+   tidak ikut berada di samping gambar */
+
+.konten-wisata::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* =========================
+   PROFIL
+   ========================= */
+
+.profil ul {
+    padding-left: 25px;
+}
+
+.profil li {
+    margin-bottom: 8px;
+}
+
+/* =========================
+   FOOTER
+   ========================= */
+
+footer {
+    background-color: #244c3a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media screen and (max-width: 600px) {
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav a {
+        margin: 0 5px;
+    }
+
+    .gambar-wisata {
+        float: none;
+        width: 100%;
+        height: auto;
+        margin: 0 0 15px;
+    }
+
+    main {
+        padding: 0 12px;
+    }
+
+    section {
+        padding: 18px;
+    }
+}
